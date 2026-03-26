@@ -1,0 +1,20 @@
+[
+  "Age",
+  "Gender",
+  "Item Purchased",
+  "Category",
+  "Location",
+  "Size",
+  "Color",
+  "Season",
+  "Review Rating",
+  "Subscription Status",
+  "Shipping Type",
+  "Discount Applied",
+  "Promo Code Used",
+  "Previous Purchases",
+  "Payment Method",
+  "Frequency of Purchases",
+  "Age_Group",
+  "Promo_Discount_Flag"
+]
